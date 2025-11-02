@@ -1,0 +1,56 @@
+body {
+  font-family: "Tahoma", sans-serif;
+  background-color: #f5f5f5;
+  margin: 20px;
+  direction: rtl;
+  color: #222;
+}
+
+/* عنوان اصلی */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* هر ردیف شامل دو لیست کنار هم */
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;           /* فاصله بین دو لیست */
+  margin-bottom: 20px; /* فاصله بین ردیف‌ها */
+}
+
+/* خود لیست‌ها */
+.list {
+  background: #fff;
+  flex: 1;                /* هرکدام نصف عرض ردیف را بگیرند */
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* عنوان هر لیست */
+.list h3 {
+  margin-top: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* آیتم‌های لیست */
+.list ul {
+  list-style-type: disc;
+  padding-right: 20px;
+  margin: 10px 0 0 0;
+}
+
+.list li {
+  margin-bottom: 6px;
+}
+
+/* برای موبایل: لیست‌ها زیر هم بیایند */
+@media (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+}
+

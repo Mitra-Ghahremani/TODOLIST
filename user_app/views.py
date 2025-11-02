@@ -28,8 +28,6 @@ def registerUser(request):
     profile=UserProfileForm()
     return render(request,"user_app/register.html",context={'user':user,'profile':profile})
 
-
-
 def loginUser(request):
     form=LoginForm()
     if request.method=="POST":

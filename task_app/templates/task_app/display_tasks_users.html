@@ -1,0 +1,29 @@
+{%  load static   %}
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <title>نمایش تو دو لیست کاربران</title>
+  <link rel="stylesheet" href="{%  static  'user_app/css/display_tasks_users.css'    %}" />
+</head>
+
+
+
+
+<body   dir="rtl">
+  
+
+ <div class="row">
+    <div class="list">
+
+<ul>
+      {{user.first_name}}تسکهای
+    {%   for  task in task  %}
+    <li> {{task.task_name}}</li>
+</ul>
+   
+{%  endfor  %} 
+    </div>
+
+</body>
+</html>

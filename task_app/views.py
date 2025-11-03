@@ -50,9 +50,4 @@ def deleteTask(request,id):
     return render(request,"task_app/delete_task.html",context={'task':task})
 
       
-def display_tasks_users(request):
-    if request.user.has_perm('task_app.view_all_tasks'):
-        user=User.objects.get(username=request.user)
-        task=user.task_set.all()
-        print(task)
-        return render (request,'task_app/display_tasks_users.html',context={"task":task,"user":user})
+

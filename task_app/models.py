@@ -9,6 +9,5 @@ class Task(models.Model):
     created=models.DateField(auto_now_add=True)
     def __str__(self):
         return f"{self.task_name}"
-    class Meta:
-        permissions=[('view_all_tasks','can view all tasks')]
+
   

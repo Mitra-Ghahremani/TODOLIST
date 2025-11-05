@@ -7,4 +7,5 @@ urlpatterns=[path("create_task/",views.createTask,name='create_task'),
              path("display_task/",views.displayTask,name="display_task"),
              path("edit_task/<int:id>/",views.editTask,name="edit_task"),
              path("delete_task/<int:id>",views.deleteTask,name="delete_task"),
+             path("show_tasks_all_users",views.tasksViewers,name='show_tasks_all_users')
 ]

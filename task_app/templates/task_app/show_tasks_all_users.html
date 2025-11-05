@@ -1,0 +1,28 @@
+{%  load static  %}
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> لیست تسک های کاربران</title>
+    <link rel="stylesheet" href="{% static 'user_app/css/show_tasks_all_users.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>لیست تسک‌های کاربران</h1>
+
+        {% for user in users %}
+            {% if user.task_set.all %}
+                <div class="user-card">
+                    <h2>تسک‌های {{ user.first_name }}:</h2>
+                    <ul>
+                        {% for task in user.task_set.all %}
+                            <li>{{ task.task_name }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            {% endif %}
+        {% endfor %}
+    </div>
+</body>
+</html>

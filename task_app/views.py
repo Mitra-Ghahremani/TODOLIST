@@ -49,9 +49,9 @@ def deleteTask(request,id):
         return HttpResponse("تسک شما با موفقیت حذف گردید")
     return render(request,"task_app/delete_task.html",context={'task':task})
 
-      
 @login_required
 def tasksViewers(request):
     if request.user.has_perm('view_task'):
         users=User.objects.all()
         return render(request,'task_app/show_tasks_all_users.html',context={'users':users})
+    return HttpResponseForbidden("You do not have permission to view this page.")
